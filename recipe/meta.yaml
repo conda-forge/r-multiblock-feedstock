@@ -3,7 +3,7 @@
 
 package:
   name: r-multiblock
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a9fc9559d3a8b5387b3906cbe002f281bcbaa3cbf9e1ac56ef2f0af96ac4c8ec
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
